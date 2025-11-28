@@ -1,2 +1,2 @@
-# Harmonyum-Universal-C-Type-HDMI-Otg-Read-Writer
-Freedom
+# Harmonyum Free Edition
+See details above

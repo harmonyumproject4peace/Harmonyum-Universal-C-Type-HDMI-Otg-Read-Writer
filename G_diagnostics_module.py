@@ -1,0 +1,2 @@
+# Diagnostics module
+print('test')
